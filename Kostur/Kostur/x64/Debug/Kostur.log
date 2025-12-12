@@ -1,0 +1,9 @@
+﻿  Main.cpp
+C:\Users\Matijas\Desktop\GRAPHICS\PROJEKAT 2D\Kostur\Source\Main.cpp(120,28): warning C4244: 'initializing': conversion from 'double' to 'float', possible loss of data
+C:\Users\Matijas\Desktop\GRAPHICS\PROJEKAT 2D\Kostur\Source\Main.cpp(121,28): warning C4244: 'initializing': conversion from 'double' to 'float', possible loss of data
+C:\Users\Matijas\Desktop\GRAPHICS\PROJEKAT 2D\Kostur\Source\Main.cpp(133,28): warning C4244: 'initializing': conversion from 'double' to 'float', possible loss of data
+C:\Users\Matijas\Desktop\GRAPHICS\PROJEKAT 2D\Kostur\Source\Main.cpp(134,28): warning C4244: 'initializing': conversion from 'double' to 'float', possible loss of data
+C:\Users\Matijas\Desktop\GRAPHICS\PROJEKAT 2D\Kostur\Source\Main.cpp(664,21): warning C4244: 'initializing': conversion from 'double' to 'float', possible loss of data
+C:\Users\Matijas\Desktop\GRAPHICS\PROJEKAT 2D\Kostur\Source\Main.cpp(1018,23): warning C4305: '-=': truncation from 'double' to 'float'
+C:\Users\Matijas\Desktop\GRAPHICS\PROJEKAT 2D\Kostur\Source\Main.cpp(1027,23): warning C4305: '+=': truncation from 'double' to 'float'
+  Kostur.vcxproj -> C:\Users\Matijas\Desktop\GRAPHICS\PROJEKAT 2D\Kostur\x64\Debug\Kostur.exe
